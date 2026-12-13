@@ -1,5 +1,5 @@
-@'
-# EventPass — Event Ticket Booking System
+﻿@'
+# EventPass â€” Event Ticket Booking System
 
 A full-stack Event Ticket Booking System built with **FastAPI**, **SQLite/SQLAlchemy**, **React**, and **Tailwind CSS**. Users can register, authenticate via JWT, browse and filter upcoming events, book passes with real-time seat tracking, and cancel upcoming reservations. Admin users can create, edit, delete events, and add seat inventory.
 
