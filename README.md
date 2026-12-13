@@ -1,5 +1,3 @@
-cd C:\Users\parti\event-booking-kata
-
 # EventPass — Full-Stack Event Ticket Booking System
 
 **Live Application (Vercel):** https://event-booking-kata-seven.vercel.app/  
