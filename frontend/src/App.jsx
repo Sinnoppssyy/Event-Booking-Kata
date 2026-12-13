@@ -315,7 +315,7 @@ export default function App() {
                 <input
                   required
                   type="text"
-                  placeholder="Partik Pratihar"
+                  placeholder="Your name"
                   className="w-full px-3.5 py-2.5 rounded-xl bg-slate-800/80 border border-slate-700 focus:outline-none focus:border-indigo-500 transition"
                   value={authForm.name}
                   onChange={(e) => setAuthForm({ ...authForm, name: e.target.value })}
@@ -1128,3 +1128,4 @@ export default function App() {
     </div>
   );
 }
+
